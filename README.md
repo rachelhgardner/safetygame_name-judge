@@ -1,30 +1,27 @@
-# SafetyGame_Name Judge
+# Name Judge
 
-whimsical and simple game for non-technical people 
-### 3. **Username Vibes Check**
-**Core mechanic:**  
-Players rate usernames on a scale from **“Private”** to **“Overshare”**. Examples: **@jessica1992miami**, **@j_roams**, **@drmikeoncology**, **@catloop**.
+**▶ Play the game: https://namejudge.lovable.app**
 
-**Why it would be fun or satisfying:**  
-People love judging names. It feels playful and social while teaching that usernames can leak identity too.
+A username can reveal more than people realize: a full name, a birth year, a
+hometown, even a profession. Name Judge helps players see how much personal
+information everyday usernames can give away.
 
-This project was built with [Lovable](https://lovable.dev).
+<img width="572" height="580" alt="image" src="https://github.com/user-attachments/assets/7d02e969-7eac-4e66-9c38-9c26872089b7" />
 
-## Build with Lovable
+## How it works
+Players rate a series of example usernames on a scale from **Private** to
+**Overshare**. Some reveal very little; others combine details such as a first
+name, birth year, and city that together point to a real person.
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/b15757cc-1b19-428b-8722-7797de00fa63).
+## Why I built it
+Online privacy advice often focuses on passwords and settings, but identity can leak
+through something as simple as a username. Designed for non-technical audiences,
+the game draws on people's natural instinct to judge names, making a subtle privacy
+lesson feel playful and social.
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+## Part of a larger series
+While at the National Cybersecurity Center, I created the Daily Challenges series:
+more than 80 games released each weekday over four months, each focused on a single,
+practical security skill.
 
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
-```
+**Built with:** React, TypeScript, Tailwind CSS · prototyped with Lovable
