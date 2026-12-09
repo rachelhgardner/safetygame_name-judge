@@ -5,9 +5,18 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Username Vibes Check — How private is your handle?" },
-      { name: "description", content: "A playful little game: rate usernames from Private to Overshare and see how much identity they leak." },
+      {
+        name: "description",
+        content:
+          "A playful little game: rate usernames from Private to Overshare and see how much identity they leak.",
+      },
       { property: "og:title", content: "Username Vibes Check" },
-      { property: "og:description", content: "Rate usernames from Private to Overshare in this whimsical privacy game." },
+      {
+        property: "og:description",
+        content: "Rate usernames from Private to Overshare in this whimsical privacy game.",
+      },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary" },
     ],
   }),
   component: Index,
